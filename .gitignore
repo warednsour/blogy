@@ -1,0 +1,11 @@
+/vendor/
+/node_modules/
+/.env
+/public/assets/css/*.css
+!/public/assets/css/.gitkeep
+/public/assets/images/*
+!/public/assets/images/.gitkeep
+*.log
+.DS_Store
+docker/db_data/
+
